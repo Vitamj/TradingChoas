@@ -14,3 +14,4 @@ scrape_configs:
     static_configs: [{targets: ["source:9100"]}]
   - job_name: rabbitmq
     static_configs: [{targets: ["rabbitmq:15692"]}]
+    metrics_path: /metrics/per-object

@@ -8,8 +8,14 @@ discovery.docker "pipeline" {
 
 discovery.relabel "pipeline" {
   targets = discovery.docker.pipeline.targets
-  rule { source_labels = ["__meta_docker_container_label_com_docker_compose_service"] target_label = "service" }
-  rule { target_label = "env" replacement = "dev" }
+  rule {
+    source_labels = ["__meta_docker_container_label_com_docker_compose_service"]
+    target_label  = "service"
+  }
+  rule {
+    target_label = "env"
+    replacement  = "dev"
+  }
 }
 
 loki.source.docker "pipeline" {
