@@ -1,0 +1,24 @@
+{
+  "revision": "71ac0d0bd1f951d2d6b70311f7d2ae404e1ffa82",
+  "sha256": {
+    "corpus.json": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f",
+    "MultiHopRAG.json": "03cfb4926461f868684903aadc8024447bdda5bb3f6804741424cce338515bff"
+  },
+  "graph": {
+    "articles": 609,
+    "entities": 4262,
+    "mentions": 14567,
+    "passages": 9010,
+    "index_llm_tokens": 0
+  },
+  "dev": 510,
+  "test": 2046,
+  "graph_weight": 0.05,
+  "null_threshold": 0.13070566561110103,
+  "examples": {
+    "inference_query": 1,
+    "comparison_query": 2542,
+    "null_query": 10,
+    "temporal_query": 2420
+  }
+}
